@@ -14,7 +14,7 @@ jobs:
       - name: Check files
         shell: bash
         run: |
-          for f in main.py requirements.txt pls/__init__.py pls/ui.py pls/tools.py pls/engine.py pls/geometry.py pls/exporters.py pls/app.py pls/base.py pls/modules.py pls/nesting.py pls/portmap.py pls/manual.py pls/arrange.py; do
+          for f in main.py requirements.txt pls/__init__.py pls/ui.py pls/tools.py pls/engine.py pls/geometry.py pls/exporters.py pls/app.py pls/base.py pls/modules.py pls/nesting.py pls/portmap.py pls/manual.py pls/arrange.py pls/busy.py pls/fastnest.py; do
             test -f "$f" || { echo "::error::Missing $f"; exit 1; }
           done
       - run: pip install -r requirements.txt
